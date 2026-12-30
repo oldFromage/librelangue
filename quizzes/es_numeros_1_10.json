@@ -1,0 +1,20 @@
+{
+  "id": "es-numbers-0-10",
+  "language": "Espagnol",
+  "title": "Numéros 0-10",
+  "prompt_header": "Numéro",
+  "answer_header": "Espagnol",
+  "items": [
+    { "prompt": "0", "answers": ["cero"]},
+    { "prompt": "1", "answers": ["uno"] },
+    { "prompt": "2", "answers": ["dos"] },
+    { "prompt": "3", "answers": ["tres"] },
+    { "prompt": "4", "answers": ["cuatro"] },
+    { "prompt": "5", "answers": ["cinco"] },
+    { "prompt": "6", "answers": ["seis"] },
+    { "prompt": "7", "answers": ["siete"] },
+    { "prompt": "8", "answers": ["ocho"] },
+    { "prompt": "9", "answers": ["nueve"] },
+    { "prompt": "10", "answers": ["diez"] }
+  ]
+}

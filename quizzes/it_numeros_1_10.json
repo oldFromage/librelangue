@@ -1,0 +1,20 @@
+{
+  "id": "it-numeros-0-10",
+  "language": "Italien",
+  "title": "Numéros 0-10",
+  "prompt_header": "Numéro",
+  "answer_header": "Italien",
+  "items": [
+    { "prompt": "0", "answers": ["zero"]},
+    { "prompt": "1", "answers": ["uno"] },
+    { "prompt": "2", "answers": ["due"] },
+    { "prompt": "3", "answers": ["tre"] },
+    { "prompt": "4", "answers": ["quattro"] },
+    { "prompt": "5", "answers": ["cinque"] },
+    { "prompt": "6", "answers": ["sei"] },
+    { "prompt": "7", "answers": ["sette"] },
+    { "prompt": "8", "answers": ["otto"] },
+    { "prompt": "9", "answers": ["nove"] },
+    { "prompt": "10", "answers": ["dieci"] }
+  ]
+}

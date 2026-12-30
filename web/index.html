@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title></title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <section id="select-view">
+      <header>
+        <h1>librelangue</h1>
+        <p class="subtitle">Quiz style table-à-la-fois</p>
+      </header>
+      <hr>
+
+      <div id="language-filters" class="filters" hidden></div>
+
+      <table id="quiz-list-table" class="data-table">
+        <thead>
+          <tr>
+            <th>Langue</th>
+            <th>Quiz</th>
+            <th class="num">Items</th>
+          </tr>
+        </thead>
+        <tbody id="quiz-list-body">
+          <tr>
+            <td colspan="3">Chargement...</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="quiz-view" hidden>
+      <nav class="top-nav">
+        <a href="#" id="back-link">&larr; Retourner à la liste des quiz</a>
+      </nav>
+
+      <header class="quiz-header">
+        <h1 id="quiz-title">Quiz</h1>
+        <span id="quiz-language" class="meta"></span>
+      </header>
+      <p id="quiz-description" class="quiz-description" hidden></p>
+      <hr>
+
+      <div class="controls">
+        <input
+          id="answer-input"
+          type="text"
+          autocomplete="off"
+          autocapitalize="off"
+          spellcheck="false"
+          placeholder="Écrire une réponse..."
+        >
+        <label class="checkbox-label">
+          <input id="ignore-accents" type="checkbox" checked>
+          Ignorer les accents
+        </label>
+        <span class="stat">Score: <strong id="score">0 / 0</strong></span>
+        <span class="stat">Temps: <strong id="timer">00:00</strong></span>
+        <button id="give-up-btn" type="button">Abandonner</button>
+        <button id="reset-btn" type="button">Recommencer</button>
+      </div>
+
+      <p id="status-msg" class="status-msg" hidden></p>
+
+      <div id="quiz-tables" class="tables-wrap"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
